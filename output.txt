@@ -1,0 +1,52 @@
+        #1.Insertion Sort Output
+
+Original Array: [5, 2, 9, 1, 5, 6]
+Sorted Array: [1, 2, 5, 5, 6, 9]
+
+
+
+        #2.Merge Sort Output
+
+Original Array: [5, 2, 9, 1, 5, 6]
+Sorted Array: [1, 2, 5, 5, 6, 9]
+
+
+
+        #3. Quick Sort
+
+Original Array: [5, 2, 9, 1, 5, 6]
+Sorted Array: [1, 2, 5, 5, 6, 9]
+
+
+       #4.Dataset
+
+Size: 1000
+Random: [3456, 123, 9876, 2345, 678]
+Sorted: [123, 678, 2345, 3456, 9876]
+Reverse: [99999, 99876, 99765, 99654, 99543]
+
+Size: 5000
+Random: [....]
+Sorted: [....]
+Reverse: [....]
+
+Size: 10000
+Random: [....]
+Sorted: [....]
+Reverse: [....]
+
+
+        #5.Time measure
+Original Array: [5, 2, 9, 1, 5, 6]
+Time taken: 0.02 ms
+
+
+
+        #6.Experiment
+
+Data: [5, 2, 9, 1, 5, 6]
+
+Insertion Sort Time: 0.01 ms
+Merge Sort Time: 0.01 ms
+Quick Sort Time: 0.01 ms
+       
